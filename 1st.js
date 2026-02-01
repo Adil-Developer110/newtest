@@ -1,0 +1,1 @@
+console.log("This is the 1st.js file in the college website codeparts directory.");
